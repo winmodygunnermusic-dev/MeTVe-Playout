@@ -1,0 +1,8 @@
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\bin\Release\Assets\background.png
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\bin\Release\Assets\logo-banner.png
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\bin\Release\MeTVePlayout.exe.config
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\bin\Release\MeTVePlayout.exe
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\bin\Release\MeTVePlayout.pdb
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\obj\Release\MeTVePlayout.csprojResolveAssemblyReference.cache
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\obj\Release\MeTVePlayout.exe
+C:\Users\modylaptop\Documents\Projects\New folder (8)\MeTVePlayout\obj\Release\MeTVePlayout.pdb
