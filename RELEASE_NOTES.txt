@@ -1,60 +1,27 @@
-MeTVe Playout Suite 1.8.0
+MeTVe Playout Suite 0.1.0-alpha
 
-Portable release for Windows XP, Vista, 7, 8, and 8.1 era systems.
+Status: Early alpha evaluation build. Not production-ready.
 
-Contents:
-- MeTVePlayout.exe
-- MeTVePlayout.exe.config
-- Assets folder
-- Data folder with seeded demo snapshot
+Target:
+- .NET Framework 4.0
+- x86 WinForms desktop application
+- Intended Windows environments: XP SP3, Vista SP2, Windows 7 SP1, Windows 8/8.1, Windows 10
 
-New in this build:
-- New `MeTVe Pro Accounts` startup window for local sign in, sign up, and Windows-user onboarding
-- Built-in MeTVe Pro Full demo accounts with seeded credentials for the packaged demo snapshot
-- Windows Login flow that auto-creates a linked MeTVe Pro Full account for the current local Windows user
-- Admin screen now includes a dedicated Windows users and MeTVe accounts inventory panel with current-session highlighting
-- Status bar and dashboard summaries now surface the signed-in account and edition
-- Five-year demo showcase schedule window with seeded monthly channel days across a rolling 5-year horizon
-- Schedule picker updated for long-range demo browsing and current/future showcase dates
-- MeTVe VIRTUAL PLAYOUT SCREEN for full 24/7 automation, TELE-style rundown control, and legacy broadcast operations
-- TELE / Alpha-Pro inspired simulation for RSS blocks, secondary events, mixed-mode Visual Basic or VBScript hooks, and external device control
-- DVB-S or UDP uplink simulation with PAL/NTSC-safe monitoring, screen-cap overlays, and frequency/status device panels
-- Vote-driven clip rotation controls with manual promote action and seeded SMS/telephone vote automation profile
-- Additional schedule metadata for trigger mode, source type, verification status, subtitle readiness, edit profiles, and secondary event profiles
-- MeTVe MAIN SCREEN
-- MeTVe PROGRAM SCREEN
-- MeTVe SCHEDULE SCREEN
-- MeTVe ONLINE SCHEDULE SCREEN
-- MeTVe VIDEO TITLER SCREEN
-- MeTVe JUKEBOX SCREEN
-- GSM SMS greeting and SMS chat overlay simulation
-- SMS poll/election chart overlay simulation
-- Love Meter and Friends Meter
-- ForAir-16 style traffic automation and online schedule publishing simulation
-- Songs, SpotAds, Banner Ads, and two-line scroll automation
-- Basic Nokia-style GSM modem status, send/receive simulation, and sponsor auto-reply SMS
-- Built-in SSG snapshot grabber workflow
-- Live song path/title/snapshot editing while on-air
-- In-app on-screen keyboard for regional text entry
-- Top-3 song vote graph, masked caller ID, digital clock/logo placement, and mouse overlay positioning
-- Embedded Windows Media Player SDK monitor with automatic source resolution for current clips and supported legacy formats
-- IPTV input desk with routable channel feeds, health status, and auto-reconnect simulation
-- Live stream output desk with RTMP, HLS, and WebRTC style endpoints plus start/stop controls and viewer monitoring
-- MeTVe PERSONAL TV SCREEN for transforming the media library into a personalized live TV experience
-- Electronic Program Guide generation and publishing with channel scheduling integration
-- Device-ready stream endpoints for desktop, browser, mobile, tablet, and smart-TV style playback
-- `Build TV` custom channel workflow for turning a personal media library into live custom TV channels
-- Custom TV channel tracking panel with classic scheduling, EPG presence, and active stream counts
-- Open-source platform messaging across the main dashboard and personal TV workflow
-- Hardware transcoding panel with accelerator, device, latency, CPU, and GPU visibility
-- Media server integrations for Plex, Jellyfin, Emby, and DLNA-style shared library bridges
-- Music-video and subtitle-ready song metadata surfaced in the MeTVe jukebox workflow
+Alpha scope:
+- Native WinForms operator interface
+- Local demo accounts and local snapshot persistence
+- Channel, schedule, media-library, graphics, EPG, and virtual playout workflows
+- Windows Media Player ActiveX preview when the control and supported codecs are installed
 
-Notes:
-- Target framework: .NET Framework 4.0
-- Platform target: x86
-- Playback can run through the built-in Windows Media Player ActiveX control without extra third-party playback software.
-- Demo credentials: `metvepro / metvepro`, `windowsdemo / windowsdemo`, `guestdemo / guestdemo`
-- Extract the zip to a normal writable folder before running.
-- If .NET Framework 4.0 is not installed on the target PC, install it first.
-- This release is a desktop simulation/MVP for playout, scheduling, graphics, alerts, and channel operations.
+Important limitations:
+- Playout, streaming outputs, hardware acceleration, modem/SMS, analytics, and external media-server connectivity include simulation components.
+- RTMP/HLS output, frame-accurate switching, DVB-S hardware, and cloud sync are not verified production integrations.
+- Windows Media Player ActiveX is optional and may not be present or enabled on every Windows installation.
+- No Windows build or OS compatibility matrix was executed for this alpha.
+- Existing checked-in EXE files are prior build artifacts and are not newly compiled alpha binaries.
+
+Testing:
+- Run only in a disposable test profile.
+- Verify local account and snapshot persistence.
+- Test playback separately on each target OS and install only trusted codecs/components.
+- Record Windows edition/service pack, .NET version, and reproduction steps in bug reports.
